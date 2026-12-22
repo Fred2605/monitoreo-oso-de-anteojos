@@ -2,6 +2,8 @@
 
 Sistema web con inteligencia artificial que encuentra osos de anteojos en las fotos y videos de las cámaras trampa del Área de Conservación Privada Chaparrí (Lambayeque, Perú) y **reconoce a cada oso por las manchas de su cara**. Está en producción en un servidor propio, para el equipo de guardaparques de la reserva.
 
+**Sistema en línea:** [osos.observer](https://osos.observer). Solo pueden entrar las cuentas del equipo de la reserva, que se crean por invitación.
+
 > **Caso de estudio.** El código y las fotos son privados porque pertenecen al proyecto con la ACP Chaparrí. Aquí se explica qué hace el sistema, cómo funciona por dentro y qué resultados tiene. En las capturas, las fotos de las cámaras se reemplazaron por recuadros grises y no aparece la ubicación de ninguna cámara.
 
 **13 osos en el catálogo · 12 080 imágenes en el conjunto de datos · 94,1 % de nombres correctos · 186 pruebas automáticas · despliegue automático**
