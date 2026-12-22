@@ -4,7 +4,7 @@ Sistema web con inteligencia artificial que encuentra osos de anteojos en las fo
 
 **Sistema en línea:** [osos.observer](https://osos.observer). Solo pueden entrar las cuentas del equipo de la reserva, que se crean por invitación.
 
-> **Caso de estudio.** El código y las fotos son privados porque pertenecen al proyecto con la ACP Chaparrí. Aquí se explica qué hace el sistema, cómo funciona por dentro y qué resultados tiene. En las capturas, las fotos de las cámaras se reemplazaron por recuadros grises y no aparece la ubicación de ninguna cámara.
+> **Caso de estudio.** El código es privado porque pertenece al proyecto con la ACP Chaparrí. Aquí se explica qué hace el sistema, cómo funciona por dentro y qué resultados tiene. Las capturas usan las fotos de demostración de la tesis y no muestran la ubicación de ninguna cámara.
 
 **13 osos en el catálogo · 12 080 imágenes en el conjunto de datos · 94,1 % de nombres correctos · 186 pruebas automáticas · despliegue automático**
 
@@ -128,4 +128,4 @@ Entre noviembre y diciembre de 2026 todo pasó a esta aplicación web, que hace 
 
 ## Sobre este repositorio
 
-Solo contiene este documento y sus capturas. El código fuente, los modelos y las fotos son privados mientras se tramita el permiso de la ACP Chaparrí para publicarlos. Las capturas salen de una instalación de prueba con las fotos de demostración de la tesis: cada foto de cámara se reemplazó por un recuadro gris, y la cámara de prueba no tiene ubicación.
+Solo contiene este documento y sus capturas. El código fuente, los modelos y el conjunto de datos son privados mientras se tramita el permiso de la ACP Chaparrí para publicarlos. Las capturas salen de una instalación de prueba con las 28 fotos de demostración de la tesis, y la cámara de prueba no tiene ubicación. Las fotos de las cámaras trampa pertenecen a la ACP Chaparrí.
